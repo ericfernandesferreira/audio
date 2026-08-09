@@ -2,7 +2,7 @@
 
 # Slackware build script for intel-onevpl
 
-# Copyright 2015-2025 Eric Fernandes Ferreira <candelabrus@gmail.com>
+# Copyright 2015-2026 Eric Fernandes Ferreira <candelabrus@gmail.com>
 # All rights reserved.
 #
 # Redistribution and use of this script, with or without modification, is
@@ -24,7 +24,7 @@
 
 PRGNAM=intel-onevpl
 SRCNAM=vpl-gpu-rt
-VERSION=${VERSION:-26.1.5}
+VERSION=${VERSION:-26.3.1}
 BUILD=${BUILD:-1}
 TAG=${TAG:-_SBo}
 
