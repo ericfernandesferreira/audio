@@ -58,7 +58,6 @@ for dir in \
   libgme \
   nvidia-sdk \
   nv-codec-headers \
-  libjxl \
   svt-av1 \
   ffmpeg-nvidia \
   libde265 \
