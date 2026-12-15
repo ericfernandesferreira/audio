@@ -27,7 +27,7 @@
 
 PRGNAM=libfdk-aac
 SRCNAM=fdk-aac
-VERSION=${VERSION:-2.0.3}
+VERSION=${VERSION:-3.0.0}
 BUILD=${BUILD:-1}
 TAG=${TAG:-_SBo}
 
@@ -97,7 +97,7 @@ find $PKG -print0 | xargs -0 file | grep -e "executable" -e "shared object" | gr
   | cut -f 1 -d : | xargs strip --strip-unneeded 2> /dev/null || true
 
 mkdir -p $PKG/usr/doc/$PRGNAM-$VERSION
-cp -a ChangeLog NOTICE OWNERS documentation/*.pdf $PKG/usr/doc/$PRGNAM-$VERSION
+cp -a ChangeLog MODULE* NOTICE OWNERS $PKG/usr/doc/$PRGNAM-$VERSION
 cat $CWD/$PRGNAM.SlackBuild > $PKG/usr/doc/$PRGNAM-$VERSION/$PRGNAM.SlackBuild
 
 mkdir -p $PKG/install
