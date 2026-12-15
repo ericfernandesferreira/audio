@@ -58,7 +58,6 @@ for dir in \
   libgme \
   libvpl \
   intel-onevpl \
-  libjxl \
   svt-av1 \
   ffmpeg-intel \
   libde265 \
