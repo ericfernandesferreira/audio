@@ -28,7 +28,7 @@
 # Modified again by Eric Fernandes Ferreira <candelabrus@gmail.com> for my personal Audio Project
 
 PRGNAM=ffmpeg
-VERSION=${VERSION:-7.1.5}
+VERSION=${VERSION:-8.1.4}
 BUILD=${BUILD:-1}
 TAG=${TAG:-_SBo}
 
@@ -84,6 +84,7 @@ find -L . \
 # --enable-libopencore_amrnb \
 # --enable-libopencore_amrwb \
 # --enable-libglslang \
+# --enable-postproc \
 
 # --enable-cuda-nvcc \ 'Only if you are using cuda'
 # --enable-npp \ 'Only if you are using cuda'
@@ -109,7 +110,6 @@ CXXFLAGS="$SLKCFLAGS -Wno-error=int-conversion -Wno-error=incompatible-pointer-t
   --enable-libvorbis \
   --enable-gpl \
   --enable-version3 \
-  --enable-postproc \
   --enable-swscale \
   --enable-libcdio \
   --enable-libssh \
