@@ -24,7 +24,7 @@
 
 PRGNAM=intel-onevpl
 SRCNAM=vpl-gpu-rt
-VERSION=${VERSION:-26.3.4}
+VERSION=${VERSION:-26.4.4}
 BUILD=${BUILD:-1}
 TAG=${TAG:-_SBo}
 
