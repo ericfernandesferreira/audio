@@ -89,6 +89,7 @@ find -L . \
 # --enable-libmfx \ old decoder for intel users
 
 patch -p1 < $CWD/fix_713.patch
+patch -p1 < $CWD/fix_vulkan.patch
 
 CFLAGS="$SLKCFLAGS -Wno-error=int-conversion -Wno-error=incompatible-pointer-types" \
 CXXFLAGS="$SLKCFLAGS -Wno-error=int-conversion -Wno-error=incompatible-pointer-types" \
