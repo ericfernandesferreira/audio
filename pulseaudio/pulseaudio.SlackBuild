@@ -38,7 +38,7 @@ if [ -z "$ARCH" ]; then
   esac
 fi
 
-wget -c https://www.freedesktop.org/software/pulseaudio/releases/$PRGNAM-$VERSION.tar.xz
+wget -c https://freedesktop.org/software/pulseaudio/releases/$PRGNAM-$VERSION.tar.xz
 
 CWD=$(pwd)
 TMP=${TMP:-/tmp/SBo}
